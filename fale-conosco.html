@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fale Conosco | BL'S Couture</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    
+    <style>
+        /* Ajustes específicos para os campos de texto no Dark Mode */
+        .form-dark {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-color);
+            color: var(--text-light);
+            border-radius: 0;
+            padding: 12px 15px;
+        }
+        .form-dark:focus {
+            background-color: #1a1a1a;
+            color: #ffffff;
+            border-color: var(--primary-color);
+            box-shadow: 0 0 5px rgba(212, 175, 55, 0.5);
+        }
+        .form-dark::placeholder {
+            color: #666666;
+        }
+        .contact-info-card {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-color);
+            padding: 40px;
+            height: 100%;
+        }
+        .contact-icon {
+            color: var(--primary-color);
+            font-size: 2rem;
+            margin-bottom: 15px;
+        }
+        .form-label {
+            color: var(--text-muted-dark);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-custom sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">BL'S Couture</a>
+            <div class="d-flex">
+                <a href="index.html" class="btn btn-outline-light btn-sm"><i class="fas fa-arrow-left me-2"></i>Voltar à Loja</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="py-5 text-center" style="background-color: var(--secondary-color); border-bottom: 1px solid var(--border-color);">
+        <div class="container">
+            <h1 style="color: var(--primary-color); letter-spacing: 2px; text-transform: uppercase;">Atendimento Exclusivo</h1>
+            <p class="text-muted" style="font-size: 1.1rem;">Estamos aqui para ajudar você a encontrar a sua assinatura olfativa.</p>
+        </div>
+    </header>
+
+    <div class="container py-5 mt-4 mb-5">
+        <div class="row g-5">
+            
+            <div class="col-lg-5">
+                <div class="contact-info-card shadow-lg">
+                    <h3 style="color: #fff; margin-bottom: 30px; border-bottom: 1px solid var(--border-color); padding-bottom: 15px;">
+                        Nossos Canais
+                    </h3>
+                    
+                    <div class="d-flex align-items-start mb-4">
+                        <i class="fab fa-whatsapp contact-icon me-3"></i>
+                        <div>
+                            <h5 style="color: var(--primary-color);">WhatsApp</h5>
+                            <p class="text-muted mb-0">(11) 99999-9999</p>
+                            <small class="text-muted">Atendimento rápido em horário comercial.</small>
+                        </div>
+                    </div>
+
+                    <div class="d-flex align-items-start mb-4">
+                        <i class="fas fa-envelope contact-icon me-3"></i>
+                        <div>
+                            <h5 style="color: var(--primary-color);">E-mail</h5>
+                            <p class="text-muted mb-0">contato@blscouture.com.br</p>
+                            <small class="text-muted">Retornamos em até 24 horas úteis.</small>
+                        </div>
+                    </div>
+
+                    <div class="d-flex align-items-start mb-4">
+                        <i class="fas fa-clock contact-icon me-3"></i>
+                        <div>
+                            <h5 style="color: var(--primary-color);">Horário de Atendimento</h5>
+                            <p class="text-muted mb-0">Segunda a Sexta: 09h às 18h</p>
+                            <p class="text-muted mb-0">Sábados: 09h às 13h</p>
+                        </div>
+                    </div>
+
+                    <div class="mt-5 pt-4" style="border-top: 1px solid var(--border-color);">
+                        <h6 class="text-uppercase text-muted mb-3" style="letter-spacing: 1px;">Acompanhe as novidades</h6>
+                        <div class="social-icons">
+                            <a href="#" class="me-3 fs-4" style="color: #fff;"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="me-3 fs-4" style="color: #fff;"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="fs-4" style="color: #fff;"><i class="fab fa-tiktok"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-7">
+                <div class="contact-info-card shadow-lg">
+                    <h3 style="color: #fff; margin-bottom: 30px; border-bottom: 1px solid var(--border-color); padding-bottom: 15px;">
+                        Envie uma Mensagem
+                    </h3>
+                    
+                    <form onsubmit="simularEnvio(event)">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label class="form-label">Nome Completo</label>
+                                <input type="text" class="form-control form-dark" placeholder="Como devemos chamá-lo?" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">E-mail</label>
+                                <input type="email" class="form-control form-dark" placeholder="seu@email.com" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">Telefone / WhatsApp</label>
+                                <input type="text" class="form-control form-dark" placeholder="(00) 00000-0000">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">Número do Pedido <small class="text-muted">(Opcional)</small></label>
+                                <input type="text" class="form-control form-dark" placeholder="Ex: #10045">
+                            </div>
+                            <div class="col-12 mt-4">
+                                <label class="form-label">Assunto</label>
+                                <select class="form-select form-dark" required>
+                                    <option value="" disabled selected>Selecione o motivo do contato...</option>
+                                    <option value="duvida">Dúvida sobre perfume</option>
+                                    <option value="pedido">Status do meu pedido</option>
+                                    <option value="troca">Troca ou Devolução</option>
+                                    <option value="elogio">Elogio / Reclamação</option>
+                                    <option value="outro">Outro assunto</option>
+                                </select>
+                            </div>
+                            <div class="col-12 mt-4">
+                                <label class="form-label">Sua Mensagem</label>
+                                <textarea class="form-control form-dark" rows="5" placeholder="Digite sua mensagem detalhada aqui..." required></textarea>
+                            </div>
+                            <div class="col-12 mt-4">
+                                <button type="submit" class="btn btn-custom w-100 py-3">
+                                    <i class="fas fa-paper-plane me-2"></i> Enviar Mensagem
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        <div class="container text-center">
+            <h5 style="font-family: 'Georgia', serif; color: var(--primary-color);">BL'S Couture</h5>
+            <p class="small mt-3">&copy; 2026 BL'S Perfumaria. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script>
+        function simularEnvio(event) {
+            event.preventDefault(); // Impede a página de recarregar
+            
+            const botao = event.target.querySelector('button[type="submit"]');
+            const textoOriginal = botao.innerHTML;
+            
+            botao.innerHTML = '<i class="fas fa-spinner fa-spin me-2"></i> Enviando...';
+            botao.disabled = true;
+
+            // Simula um tempo de carregamento de 2 segundos
+            setTimeout(() => {
+                botao.innerHTML = '<i class="fas fa-check me-2"></i> Mensagem Enviada!';
+                botao.style.backgroundColor = '#198754'; // Verde sucesso
+                botao.style.borderColor = '#198754';
+                botao.style.color = '#fff';
+                
+                // Limpa o formulário
+                event.target.reset();
+
+                alert("Obrigado por entrar em contato! Nossa equipe retornará no seu e-mail em breve.");
+
+                // Volta o botão ao normal depois de 3 segundos
+                setTimeout(() => {
+                    botao.innerHTML = textoOriginal;
+                    botao.style.backgroundColor = '';
+                    botao.style.borderColor = '';
+                    botao.style.color = '';
+                    botao.disabled = false;
+                }, 3000);
+
+            }, 2000);
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BL'S Perfumaria</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-custom sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">BL'S Couture</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon" style="filter: invert(1);"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#produtos">Femininos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#produtos">Masculinos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="sobre-nos.html">Sobre Nós</a></li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#modalCarrinho" style="cursor: pointer;">
+                            <i class="fas fa-shopping-bag fa-lg"></i> 
+                            <span id="contador-carrinho" class="badge bg-warning text-dark rounded-circle">0</span>
+                            <span id="total-carrinho" class="ms-2 fw-bold text-white d-none d-lg-inline"></span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="4000">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="logogfundi.png" class="d-block w-100 hero-img" alt="Perfume Luxo">
+                <div class="carousel-caption d-flex flex-column justify-content-center h-100">
+                    <h1>Descubra Sua Assinatura</h1>
+                    <p>Fragrâncias exclusivas que marcam momentos inesquecíveis.</p>
+                    <div><a href="#produtos" class="btn btn-custom mt-3">Ver Coleção</a></div>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="logogfundi.png" class="d-block w-100 hero-img" alt="Perfume Elegante">
+                <div class="carousel-caption d-flex flex-column justify-content-center h-100">
+                    <h1>Essências Magnéticas</h1>
+                    <p>Deixe um rastro de elegância por onde passar.</p>
+                    <div><a href="#produtos" class="btn btn-custom mt-3">Linha Masculina</a></div>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="logogfundi.png" class="d-block w-100 hero-img" alt="Perfume Floral">
+                <div class="carousel-caption d-flex flex-column justify-content-center h-100">
+                    <h1>Notas Inesquecíveis</h1>
+                    <p>Encontre a combinação perfeita para a sua pele.</p>
+                    <div><a href="#produtos" class="btn btn-custom mt-3">Linha Feminina</a></div>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span><span class="visually-hidden">Anterior</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span><span class="visually-hidden">Próximo</span>
+        </button>
+    </header>
+
+    <section id="produtos" class="container py-5 mt-4">
+        <h2 class="text-center secao-titulo">Nossa Coleção Exclusiva</h2>
+        
+      
+        <div class="row g-4 mt-2" id="lista-produtos">
+            
+            <div class="col-md-6 col-lg-3 item-produto" data-categoria="mulher">
+                <div class="card card-produto h-100 text-center">
+                    <img src="perfumemulher.png" class="card-img-top" alt="Malbec">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Rose Velvet</h5>
+                        <p class="card-text text-muted small">Rose Velvet - 100ml<br> Floral & Intenso</p>
+                        <div class="mt-auto">
+                            <p class="preco">R$ 261,16</p>
+                            <button class="btn btn-comprar"><i class="fas fa-cart-plus me-2"></i>Adicionar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3 item-produto" data-categoria="mulher">
+                <div class="card card-produto h-100 text-center">
+                    <img src="AOI_d_8Uu-t7422JgZI0SUbAkvHYy36z-a2RdOdkVZmwfT3GU8N7a3VOzUDeoaCSmqnX2MIbnOJUAp-4xfNhNTmiqEfxNOviQWcRR9dBYSso8FcGDx8BvAx8yvU8oT3o6YLduUShOLpNLiPygqW_Snp6UkaHFQc0gMELj0K6Yj0coUtF_6-_3Qs1024-rj.png" class="card-img-top" alt="Oceanic Wood">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Champagne Blush</h5>
+                        <p class="card-text text-muted small">Champagne Blush - 150ml<br>Fresco & Picante</p>
+                        <div class="mt-auto">
+                            <p class="preco">R$ 389,00</p>
+                            <button class="btn btn-comprar"><i class="fas fa-cart-plus me-2"></i>Adicionar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3 item-produto" data-categoria="mulher">
+                <div class="card card-produto h-100 text-center">
+                    <img src="perfumenovo1.png" class="card-img-top" alt="Citrus Bloom">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Pasteque Petit Amie</h5>
+                        <p class="card-text text-muted small">Pasteque Petit Amie - 175ml<br> Frutal & Aquático.</p>
+                        <div class="mt-auto">
+                            <p class="preco">R$ 210,00</p>
+                            <button class="btn btn-comprar"><i class="fas fa-cart-plus me-2"></i>Adicionar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3 item-produto" data-categoria="masculino">
+                <div class="card card-produto h-100 text-center">
+                    <img src="perfumemulher3.png" class="card-img-top" alt="Noir Elixir">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Evasion Noire </h5>
+                        <p class="card-text text-muted small">Evasion Noire - 100ml<br>Amadeirado & Magnético.</p>
+                        <div class="mt-auto">
+                            <p class="preco">R$ 120,00</p>
+                            <button class="btn btn-comprar"><i class="fas fa-cart-plus me-2"></i>Adicionar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3 item-produto" data-categoria="masculino">
+                <div class="card card-produto h-100 text-center">
+                    <img src="perfumemulher4.png" class="card-img-top" alt="Velvet Rose">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Midnight Sapphire</h5>
+                        <p class="card-text text-muted small">Midnight Sapphire - 250ml<br>Amadeirado & Especiado.</p>
+                        <div class="mt-auto">
+                            <p class="preco">R$ 149,90</p>
+                            <button class="btn btn-comprar"><i class="fas fa-cart-plus me-2"></i>Adicionar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col-md-6 col-lg-3 item-produto" data-categoria="masculino">
+                <div class="card card-produto h-100 text-center">
+                    <img src="perfumemulher5.png" class="card-img-top" alt="Royal Iris">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Obsidian Spice</h5>
+                        <p class="card-text text-muted small">Obsidian Spice - 150ml<br>Picante & Oriental.</p>
+                        <div class="mt-auto">
+                            <p class="preco">R$ 220,00</p>
+                            <button class="btn btn-comprar"><i class="fas fa-cart-plus me-2"></i>Adicionar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3 item-produto" data-categoria="unissex">
+                <div class="card card-produto h-100 text-center">
+                    <img src="perfumemulher6.png" class="card-img-top" alt="Citrus Vetiver">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Silver Oud Unissex</h5>
+                        <p class="card-text text-muted small">Silver Oud Unissex - 100ml<br>Fresco & Amadeirado.</p>
+                        <div class="mt-auto">
+                            <p class="preco">R$ 115,00</p>
+                            <button class="btn btn-comprar"><i class="fas fa-cart-plus me-2"></i>Adicionar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3 item-produto" data-categoria="unissex">
+                <div class="card card-produto h-100 text-center">
+                    <img src="perfumemulher7.png" class="card-img-top" alt="Sauvage Night">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Golden Myrrh Unissex</h5>
+                        <p class="card-text text-muted small">Golden Myrrh Unissex - 100ml<br>Resinoso & Quente.</p>
+                        <div class="mt-auto">
+                            <p class="preco">R$ 249,90</p>
+                            <button class="btn btn-comprar"><i class="fas fa-cart-plus me-2"></i>Adicionar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="container-fluid bg-light py-5 mt-5 border-top">
+        <div class="container">
+            <div class="row text-center g-4">
+                <div class="col-md-4">
+                    <i class="fas fa-shipping-fast fa-3x mb-3" style="color: var(--primary-color);"></i>
+                    <h4>Frete Grátis</h4>
+                    <p class="text-muted">Em compras acima de R$ 300,00 para todo o Brasil.</p>
+                </div>
+                <div class="col-md-4">
+                    <i class="fas fa-gem fa-3x mb-3" style="color: var(--primary-color);"></i>
+                    <h4>Produto Original</h4>
+                    <p class="text-muted">Garantia de procedência em todas as nossas marcas.</p>
+                </div>
+                <div class="col-md-4">
+                    <i class="fas fa-credit-card fa-3x mb-3" style="color: var(--primary-color);"></i>
+                    <h4>Parcelamento</h4>
+                    <p class="text-muted">Parcele em até 10x sem juros no cartão de crédito.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <footer>
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <h5 style="font-family: 'Georgia', serif; color: var(--primary-color);">BL'S Couture</h5>
+                    <p class="small">É mais que um slogan. É o luxo que você veste sem tocar!</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Links Úteis</h5>
+                    <ul class="list-unstyled small">
+                        <li><a href="politica-privacidade.html">Política de Privacidade</a></li>
+                        <li><a href="fale-conosco.html">Fale Conosco</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5>Siga-nos</h5>
+                    <div class="social-icons">
+                        <a href="https://www.instagram.com/andi.sccp/"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.instagram.com/tiagohirox/"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.instagram.com/sm.tmt_/"><i class="fab fa-instagram"></i></a>
+                    </div>
+                    
+                    </div>
+                    <p class="mt-3 small"><i class="fas fa-envelope me-2"></i> contato@blscouture.com.br</p>
+                </div>
+            </div>
+            <div class="row mt-4 border-top border-secondary pt-3">
+                <div class="col text-center small">
+                    <p>&copy; 2026 BL'S Perfumaria. Todos os direitos reservados.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal fade" id="modalCarrinho" tabindex="-1" aria-labelledby="modalCarrinhoLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content rounded-0">
+                <div class="modal-header border-bottom-0">
+                    <h5 class="modal-title" id="modalCarrinhoLabel" style="font-family: 'Georgia', serif; color: var(--primary-color);">
+                        <i class="fas fa-shopping-bag me-2"></i>Seu Carrinho
+                    </h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+                </div>
+                
+                <div class="modal-body">
+                    <ul id="lista-carrinho" class="list-group list-group-flush mb-3">
+                        <li class="list-group-item text-center text-muted">Seu carrinho está vazio.</li>
+                    </ul>
+                    <div class="d-flex justify-content-between align-items-center fw-bold fs-5 mt-4 pt-3 border-top">
+                        <span>Total a Pagar:</span>
+                        <span id="modal-total-preco" style="color: var(--primary-color);">R$ 0,00</span>
+                    </div>
+                </div>
+                
+                <div class="modal-footer border-top-0">
+                    <button type="button" class="btn btn-light rounded-0" data-bs-dismiss="modal">Continuar Comprando</button>
+                    <button type="button" class="btn btn-custom w-50" onclick="finalizarCompra()">Finalizar Compra</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+    
+    <a href="https://wa.me/5511999999999?text=Olá!%20Estou%20no%20site%20da%20BL'S%20Couture%20e%20gostaria%20de%20ajuda." class="whatsapp-btn" target="_blank" rel="noopener noreferrer">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+</body>
+</html>

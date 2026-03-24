@@ -1,0 +1,288 @@
+/* --- Variáveis de Cores e Fontes (TEMA ESCURO) --- */
+:root {
+    --primary-color: #d4af37; /* Dourado Premium (Mantido) */
+    --secondary-color: #0a0a0a; /* Preto quase absoluto para navbar/footer */
+    --bg-dark: #121212; /* Fundo principal da página (Chumbo profundo) */
+    --bg-card: #1e1e1e; /* Fundo dos cartões e seções (Cinza escuro) */
+    --text-light: #e0e0e0; /* Cor do texto principal (Cinza claro) */
+    --text-muted-dark: #aaaaaa; /* Cor para textos secundários */
+    --border-color: #333333; /* Bordas sutis */
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-dark); /* Fundo escuro */
+    color: var(--text-light); /* Texto claro */
+}
+
+h1, h2, h3, h4, h5, h6, .navbar-brand {
+    font-family: 'Georgia', serif; /* Fonte serifada para elegância */
+    color: #ffffff; /* Títulos em branco puro */
+}
+
+/* Sobrescrita de cores do Bootstrap para o modo escuro */
+.text-muted {
+    color: var(--text-muted-dark) !important;
+}
+
+.bg-light {
+    background-color: var(--bg-card) !important; /* Transforma seções claras em escuras */
+    border-top: 1px solid var(--border-color) !important;
+}
+
+/* --- Barra de Navegação --- */
+.navbar-custom {
+    background-color: var(--secondary-color);
+    padding: 15px 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.navbar-custom .navbar-brand {
+    color: var(--primary-color);
+    font-size: 1.8rem;
+    letter-spacing: 2px;
+}
+
+.navbar-custom .nav-link {
+    color: var(--text-light);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 0.85rem;
+    margin: 0 10px;
+    transition: color 0.3s;
+}
+
+.navbar-custom .nav-link:hover {
+    color: var(--primary-color);
+}
+
+/* --- Carrossel Principal (Hero) - DESTACANDO A IMAGEM --- */
+#heroCarousel {
+    height: 70vh;
+    background-color: var(--secondary-color);
+}
+
+.hero-img {
+    height: 70vh;
+    object-fit: cover;
+    /* MUDANÇA AQUI: Aumentei o brilho de 0.45 para 0.7.
+       Isso faz a imagem aparecer muito mais, ficando menos "apagada".
+    */
+    filter: brightness(0.7); 
+}
+
+.carousel-caption {
+    bottom: 0;
+    top: 0;
+    text-align: center;
+    z-index: 10;
+    /* Adiciona um fundo degradê sutil atrás do texto para melhorar leitura */
+    background: linear-gradient(to top, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.2) 50%, rgba(0,0,0,0) 100%);
+}
+
+.carousel-caption h1 {
+    font-size: 4rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-weight: bold;
+    /* Sombra mais forte no texto para garantir leitura na imagem mais clara */
+    text-shadow: 3px 3px 15px rgba(0,0,0,1); 
+    margin-bottom: 15px;
+}
+
+.carousel-caption p {
+    font-size: 1.4rem;
+    font-weight: 400;
+    text-shadow: 2px 2px 10px rgba(0,0,0,1);
+    margin-bottom: 30px;
+}
+
+/* Botão Personalizado (Ajustado para brilhar no escuro) */
+.btn-custom {
+    background-color: var(--primary-color);
+    color: var(--secondary-color); /* Texto preto no botão dourado */
+    font-weight: bold;
+    border: 2px solid var(--primary-color);
+    padding: 12px 35px;
+    border-radius: 0;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 0.9rem;
+    transition: all 0.3s;
+    box-shadow: 0 0 15px rgba(212, 175, 55, 0.3); /* Brilho dourado */
+}
+
+.btn-custom:hover {
+    background-color: transparent;
+    color: var(--primary-color);
+    box-shadow: 0 0 25px rgba(212, 175, 55, 0.6);
+}
+
+/* --- Seção de Produtos (Dark Mode) --- */
+.secao-titulo {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--primary-color); /* Títulos das seções agora em dourado */
+    margin-bottom: 40px;
+}
+
+.secao-titulo::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 2px;
+    background-color: var(--primary-color);
+    margin: 15px auto 0;
+}
+
+.card-produto {
+    border: 1px solid var(--border-color); /* Borda escura sutil */
+    border-radius: 0;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background-color: var(--bg-card); /* Fundo do cartão escuro */
+}
+
+.card-produto:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.5); /* Sombra mais escura */
+    border-color: var(--primary-color); /* Borda dourada ao passar o mouse */
+}
+
+.card-produto img {
+    height: 280px;
+    object-fit: cover;
+    border-radius: 0;
+    padding: 15px;
+    /* Opcional: se as fotos dos perfumes tiverem fundo branco, isso ajuda a integrar: */
+    /* mix-blend-mode: multiply; filter: contrast(1.2); */
+}
+
+.card-title {
+    font-family: 'Georgia', serif;
+    font-size: 1.2rem;
+    color: #ffffff; /* Nome do produto em branco */
+}
+
+.preco {
+    color: var(--primary-color);
+    font-size: 1.4rem;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+.btn-comprar {
+    background-color: transparent;
+    border: 1px solid var(--primary-color);
+    color: var(--primary-color);
+    width: 100%;
+    border-radius: 0;
+    text-transform: uppercase;
+    transition: all 0.3s;
+}
+
+.btn-comprar:hover {
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+}
+
+/* --- Footer --- */
+footer {
+    background-color: var(--secondary-color);
+    color: var(--text-muted-dark);
+    padding: 50px 0 20px;
+    margin-top: 60px;
+    border-top: 3px solid var(--primary-color);
+}
+
+footer h5 {
+    color: #fff;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+footer a {
+    color: var(--text-muted-dark);
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+footer a:hover {
+    color: var(--primary-color);
+}
+
+.social-icons a {
+    font-size: 1.5rem;
+    margin-right: 15px;
+    color: var(--text-light);
+}
+.social-icons a:hover {
+    color: var(--primary-color);
+}
+
+/* --- Modal do Carrinho (Dark Mode) --- */
+.modal-content {
+    background-color: var(--bg-card);
+    color: var(--text-light);
+    border: 1px solid var(--border-color);
+}
+
+.modal-header {
+    border-bottom: 1px solid var(--border-color);
+}
+
+/* Inverte a cor do botão 'X' de fechar o modal para branco */
+.btn-close {
+    filter: invert(1) grayscale(100%) brightness(200%);
+}
+
+.list-group-item {
+    background-color: var(--bg-card);
+    color: var(--text-light);
+    border-color: var(--border-color);
+}
+
+/* --- Botão WhatsApp Flutuante (Mantido) --- */
+.whatsapp-btn {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background-color: #25d366;
+    color: white;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 35px;
+    box-shadow: 2px 2px 15px rgba(0, 0, 0, 0.4);
+    z-index: 1000;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    animation: pulse-wa 2s infinite;
+}
+
+.whatsapp-btn:hover {
+    background-color: #1ebe57;
+    color: white;
+    transform: scale(1.1);
+}
+
+@keyframes pulse-wa {
+    0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+    70% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+}
+
+/* Ajuste de responsividade para celulares */
+@media (max-width: 768px) {
+    .carousel-caption h1 {
+        font-size: 2.2rem;
+    }
+    .hero-img {
+        height: 60vh;
+    }
+    #heroCarousel {
+        height: 60vh;
+    }
+}
